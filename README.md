@@ -63,6 +63,8 @@ How long does an NFL game really take on the clock on the wall? We timed every g
 Data is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), built on nflverse data (CC BY 4.0).
 Please credit **"NibDaily analysis of nflverse data"** and link to https://nibdaily.com/nfl-game-length-study/ .
 
+**DOI:** [10.5281/zenodo.25286816](https://doi.org/10.5281/zenodo.25286816) (archived on Zenodo)
+
 Also on Kaggle: https://www.kaggle.com/datasets/nibdaily/nfl-game-length-2025-2026-465-games-timed
 
 Questions or a custom cut of the data: nibdaily@gmail.com
